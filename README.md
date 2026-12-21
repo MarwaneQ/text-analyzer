@@ -269,15 +269,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👥 Authors
+## 👥 Author
 
 - **Merouane Bensadallah** - _Initial work_ - [MarwaneQ](https://github.com/MarwaneQ)
-
-### Course Information
-
-- **Course**: Concurrency Programming (2025-2026)
-- **Instructor**: Dr. Boudjellal Nada
-- **Institution**: NTIC - GL
 
 ---
 
